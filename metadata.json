@@ -1,0 +1,6 @@
+{
+  "name": "Vehicle Care",
+  "description": "All-in-one Android vehicle manager for fuel efficiency, maintenance & service intervals, total cost of ownership expenses, a PIN-locked digital document wallet with renewal alerts, CSV export, and AI diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
